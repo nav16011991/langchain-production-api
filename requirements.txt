@@ -1,0 +1,11 @@
+langchain_HuggingFaceHub
+langchain-anthropic
+langgraph
+langsmith
+fastapi
+uvicorn
+slowapi
+pydantic-settings
+python-dotenv
+pytest
+httpx
